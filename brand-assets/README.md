@@ -1,0 +1,6 @@
+# Ignis Ascend — Logo assets v1.0
+
+Vector reconstruction of the selected Ascending Monogram concept. Flat Mineral Green #31594D, Copper #B85C38, Ink #171918, Warm Ivory #F6F4EF. Wordmark is outlined Lato Heavy, a locally available substitute for Manrope; website typography remains Manrope. No font dependency in SVG. This is a proposed production asset set, pending final visual approval and trademark clearance. Print PDFs are vector RGB, not press-certified CMYK.
+
+## Codex integration
+Copy svg/header-color.svg and svg/header-white.svg into public/brand/; use header-color on light surfaces and header-white on dark surfaces. Use horizontal-color for full tagline signatures. Copy web/favicon.ico, web/favicon.svg and web/apple-touch-icon.png into the appropriate Next.js metadata locations or public/ and configure metadata icons; avoid duplicate conflicting favicon conventions. Use symbol-color for compact mobile branding. Set meaningful alt text when logo is a home link. Preserve aspect ratio, no recoloring, shadows, stretching or gradients. Use clear space at least one quarter of symbol height. At small sizes use symbol only; inspect 16px favicon in browser. Do not replace website design tokens.
